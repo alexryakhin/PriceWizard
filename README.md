@@ -64,7 +64,7 @@ We don’t operate a backend that stores your App Store data. Your API key stays
 
 ## Website / SEO
 
-The site includes `robots.txt`, `sitemap.xml`, canonical URLs, Open Graph and Twitter Card meta tags, and JSON-LD (homepage). The live URL is **https://alexryakhin.github.io/PriceWizard**. If you change domain or path, search for that URL and replace it in `robots.txt`, `sitemap.xml`, and each HTML file (canonical, og:url, og:image, twitter:image, and the ld+json script on the homepage).
+The site includes `robots.txt`, `sitemap.xml`, canonical URLs, Open Graph and Twitter Card meta tags, and JSON-LD (homepage). The live URL is **https://alexriakhin.com/PriceWizard**. If you change domain or path, search for that URL and replace it in `robots.txt`, `sitemap.xml`, and each HTML file (canonical, og:url, og:image, twitter:image, and the ld+json script on the homepage).
 
 ---
 

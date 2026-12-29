@@ -1,5 +1,5 @@
-# PriceWizard – https://alexryakhin.github.io/PriceWizard
+# PriceWizard – https://alexriakhin.com/PriceWizard
 User-agent: *
 Allow: /
 
-Sitemap: https://alexryakhin.github.io/PriceWizard/sitemap.xml
+Sitemap: https://alexriakhin.com/PriceWizard/sitemap.xml
